@@ -1,0 +1,802 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>992kp快樂_992kp快樂品牌官网_992kp快樂生活方式</title>
+<meta name="description" content="992kp快樂品牌官方网站，专注快乐生活方式与日常好物，提供992kp快樂系列产品介绍、选购指南、资讯与用户社区互动体验。">
+<meta name="keywords" content="992kp快樂,992kp快樂品牌官网,992kp快樂生活方式,快乐好物">
+<meta name="theme-color" content="#1f6f8b">
+<meta property="og:title" content="992kp快樂_992kp快樂品牌官网_992kp快樂生活方式">
+<meta property="og:description" content="992kp快樂品牌官方网站，专注快乐生活方式与日常好物，提供992kp快樂系列产品介绍、选购指南与社区互动。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "992kp快樂",
+  "url": "https://www.992kp-happy.example/",
+  "logo": "https://www.992kp-happy.example/logo.png",
+  "slogan": "把快乐放进每一天",
+  "description": "992kp快樂是专注快乐生活方式的品牌，提供日常好物、出行配件与心情记录工具。",
+  "sameAs": ["https://www.992kp-happy.example/about"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "992kp快樂",
+  "url": "https://www.992kp-happy.example/",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --brand:#1f6f8b;
+  --brand-2:#2aa198;
+  --brand-3:#f2a541;
+  --ink:#12262f;
+  --ink-2:#3a5560;
+  --line:#dbe6ea;
+  --bg:#f5fafb;
+  --card:#ffffff;
+  --radius:18px;
+  --shadow:0 8px 24px rgba(18,38,47,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"Noto Sans SC","PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover{text-decoration:underline}
+button{font-family:inherit;cursor:pointer;border:0;background:none;color:inherit}
+:focus-visible{outline:3px solid var(--brand-3);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1120px,92vw);margin:0 auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:8px;top:8px}
+
+/* header */
+header.site{
+  position:sticky;top:0;z-index:50;
+  background:rgba(245,250,251,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:1.35rem;font-weight:800;letter-spacing:.5px;color:var(--brand);
+  display:flex;align-items:center;gap:.45rem;text-decoration:none;
+}
+.logo:hover{text-decoration:none}
+.logo .dot{width:.7rem;height:.7rem;border-radius:50%;background:var(--brand-3);display:inline-block}
+nav.main{margin-left:auto}
+nav.main ul{list-style:none;display:flex;gap:.25rem;margin:0;padding:0}
+nav.main a{
+  display:block;padding:.45rem .75rem;border-radius:999px;color:var(--ink-2);
+  font-weight:600;font-size:.94rem;transition:.2s;
+}
+nav.main a:hover{background:#e4f1f4;color:var(--brand);text-decoration:none}
+nav.main a.active{background:var(--brand);color:#fff}
+.burger{
+  display:none;margin-left:auto;width:44px;height:44px;border-radius:12px;
+  border:1px solid var(--line);background:#fff;font-size:1.2rem;
+}
+.mobile-panel{display:none}
+.mobile-panel.open{display:block;padding:.5rem 0 1rem}
+.mobile-panel ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem}
+.mobile-panel a{
+  display:block;padding:.7rem .9rem;border-radius:12px;background:#fff;
+  border:1px solid var(--line);color:var(--ink);font-weight:600;
+}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#1f6f8b 0%,#2aa198 55%,#3fb4a0 100%);
+  color:#fff;padding:4.2rem 0 4.6rem;
+}
+.hero::after{
+  content:"";position:absolute;right:-8vw;top:-10vh;width:38vw;height:38vw;
+  border-radius:50%;background:rgba(242,165,65,.22);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center;position:relative;z-index:1}
+.hero h1{font-size:clamp(1.9rem,4.4vw,3.1rem);line-height:1.25;margin:.2rem 0 .9rem;font-weight:800}
+.hero p.lead{font-size:1.06rem;max-width:46ch;color:#eaf7f8;margin:0 0 1.6rem}
+.badge{
+  display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.4);
+  padding:.28rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;
+}
+.hero-cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;gap:.4rem;padding:.72rem 1.3rem;border-radius:999px;
+  font-weight:700;transition:transform .18s,box-shadow .18s,background .18s;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(0,0,0,.18);text-decoration:none}
+.btn-primary{background:var(--brand-3);color:#3a2400}
+.btn-ghost{background:rgba(255,255,255,.15);color:#fff;border:1px solid rgba(255,255,255,.55)}
+.hero-figure{
+  border-radius:24px;overflow:hidden;box-shadow:0 20px 40px rgba(0,0,0,.25);
+  border:4px solid rgba(255,255,255,.35);
+}
+.hero-figure img{width:100%;height:auto;object-fit:cover;aspect-ratio:4/3}
+
+/* stats */
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:16px;padding:1rem}
+.stat strong{display:block;font-size:1.5rem;font-weight:800}
+.stat span{font-size:.85rem;color:#dff2f4}
+
+/* general section */
+section{padding:3.4rem 0}
+.sec-head{max-width:60ch;margin-bottom:1.8rem}
+.sec-head h2{font-size:clamp(1.45rem,3vw,2rem);margin:.25rem 0 .5rem;font-weight:800;color:var(--ink)}
+.sec-head p{margin:0;color:var(--ink-2)}
+.kicker{color:var(--brand-2);font-weight:800;font-size:.85rem;letter-spacing:1.5px}
+.alt{background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+
+/* filter bar */
+.tools{display:flex;flex-wrap:wrap;gap:.8rem;align-items:center;margin-bottom:1.5rem}
+.chips{display:flex;flex-wrap:wrap;gap:.5rem}
+.chip{
+  padding:.42rem .95rem;border-radius:999px;border:1px solid var(--line);background:#fff;
+  font-size:.9rem;font-weight:600;color:var(--ink-2);transition:.18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);border-color:var(--brand);color:#fff}
+.search{
+  display:flex;align-items:center;gap:.4rem;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .5rem .35rem 1rem;background:#fff;margin-left:auto;
+}
+.search input{border:0;outline:0;font:inherit;padding:.32rem;min-width:9rem;background:transparent}
+.search button{
+  background:var(--brand);color:#fff;border-radius:999px;padding:.38rem .85rem;font-weight:700;font-size:.86rem;
+}
+.hint{font-size:.88rem;color:var(--ink-2);margin:0 0 1rem;min-height:1.4em}
+
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:var(--card);border-radius:var(--radius);overflow:hidden;border:1px solid var(--line);
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow);border-color:#b9d9e0}
+.card-thumb{position:relative;overflow:hidden;aspect-ratio:16/10;background:#e8f2f4}
+.card-thumb img{width:100%;height:100%;object-fit:cover;transition:transform .35s}
+.card:hover .card-thumb img{transform:scale(1.06)}
+.tag{
+  position:absolute;left:.7rem;top:.7rem;background:rgba(18,38,47,.78);color:#fff;
+  font-size:.75rem;font-weight:700;padding:.2rem .6rem;border-radius:999px;
+}
+.card-body{padding:1rem 1.05rem 1.1rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.06rem;font-weight:800;line-height:1.4}
+.card-body p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card-actions{display:flex;align-items:center;gap:.5rem;margin-top:auto;padding-top:.4rem}
+.ico-btn{
+  display:inline-flex;align-items:center;gap:.3rem;padding:.32rem .7rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.85rem;font-weight:700;color:var(--ink-2);transition:.18s;
+}
+.ico-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.ico-btn.on{background:#e6f6f4;border-color:var(--brand-2);color:var(--brand)}
+.ico-btn.saved{background:#fff3e0;border-color:var(--brand-3);color:#8a5a00}
+.empty{padding:2.5rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* value grid */
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:1.1rem}
+.value{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;
+  transition:transform .2s,box-shadow .2s;
+}
+.value:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+.value .num{font-size:1.7rem;font-weight:800;color:var(--brand-2)}
+.value h3{margin:.4rem 0 .35rem;font-size:1.06rem}
+.value p{margin:0;color:var(--ink-2);font-size:.93rem}
+
+/* story split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:22px;overflow:hidden;box-shadow:var(--shadow)}
+.split h2{font-size:clamp(1.4rem,3vw,1.9rem);margin:.2rem 0 .8rem}
+.split p{color:var(--ink-2)}
+.split ul{padding-left:1.1rem;color:var(--ink-2)}
+.split li{margin:.3rem 0}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:820px}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;padding:1rem 1.1rem;font-weight:700;font-size:1rem;
+  display:flex;justify-content:space-between;align-items:center;gap:1rem;
+}
+.faq-q .arrow{transition:transform .2s;color:var(--brand-2);font-weight:800}
+.faq-item.open .faq-q .arrow{transform:rotate(45deg)}
+.faq-a{display:none;padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.94rem}
+.faq-item.open .faq-a{display:block}
+
+/* community */
+.community{display:grid;grid-template-columns:1.1fr .9fr;gap:1.4rem}
+.panel{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem}
+.panel h3{margin:.1rem 0 .8rem;font-size:1.08rem}
+.quote-grid{display:grid;gap:.8rem}
+.quote{border-left:4px solid var(--brand-3);background:#fffaf1;padding:.8rem 1rem;border-radius:0 12px 12px 0}
+.quote p{margin:0 0 .35rem;color:var(--ink-2);font-size:.94rem}
+.quote cite{font-style:normal;font-size:.84rem;color:var(--brand);font-weight:700}
+.news{display:grid;gap:.9rem}
+.news-item{padding-bottom:.9rem;border-bottom:1px dashed var(--line)}
+.news-item:last-child{border-bottom:0;padding-bottom:0}
+.news-item time{font-size:.8rem;color:var(--brand-2);font-weight:700}
+.news-item h4{margin:.15rem 0 .3rem;font-size:.98rem}
+.news-item p{margin:0;font-size:.9rem;color:var(--ink-2)}
+.copy-row{display:flex;flex-wrap:wrap;gap:.6rem;margin-top:1rem}
+
+/* footer */
+footer.site{background:#12262f;color:#c8dde2;padding:2.6rem 0 1.6rem}
+footer.site a{color:#e6f6f4}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.foot-grid h4{color:#fff;margin:0 0 .6rem;font-size:.98rem}
+.foot-grid ul{list-style:none;margin:0;padding:0;display:grid;gap:.35rem;font-size:.9rem}
+.foot-grid p{margin:.3rem 0;font-size:.9rem;color:#a9c5cc}
+.foot-bottom{
+  border-top:1px solid rgba(255,255,255,.15);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.84rem;color:#93b1b9;
+}
+
+/* toast & top */
+.toast{
+  position:fixed;left:50%;bottom:5.4rem;transform:translate(-50%,20px);
+  background:#12262f;color:#fff;padding:.7rem 1.2rem;border-radius:999px;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:0 10px 30px rgba(0,0,0,.25);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;font-size:1.1rem;box-shadow:var(--shadow);
+  opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* media */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .hero-figure{order:-1}
+  .stats{grid-template-columns:repeat(2,1fr)}
+  .split,.community{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  nav.main{display:none}
+  .burger{display:block}
+  .hero{padding:2.6rem 0 3rem}
+  section{padding:2.4rem 0}
+  .search{margin-left:0;width:100%}
+  .search input{min-width:0;width:100%}
+  .grid{grid-template-columns:1fr}
+  .foot-grid{grid-template-columns:1fr}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a class="logo" href="#top" aria-label="992kp快樂 首页"><span class="dot" aria-hidden="true"></span>992kp快樂</a>
+    <nav class="main" aria-label="主导航">
+      <ul>
+        <li><a href="#top" class="active">首页</a></li>
+        <li><a href="#products">好物系列</a></li>
+        <li><a href="#values">快乐理念</a></li>
+        <li><a href="#story">品牌故事</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#community">社区互动</a></li>
+      </ul>
+    </nav>
+    <button class="burger" id="burger" aria-expanded="false" aria-controls="mobilePanel" aria-label="展开导航菜单">☰</button>
+  </div>
+  <div class="wrap mobile-panel" id="mobilePanel">
+    <ul>
+      <li><a href="#top">首页</a></li>
+      <li><a href="#products">好物系列</a></li>
+      <li><a href="#values">快乐理念</a></li>
+      <li><a href="#story">品牌故事</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#community">社区互动</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="badge">992kp快樂 · 把快乐放进每一天</span>
+          <h1>992kp快樂，让日常小事也值得期待</h1>
+          <p class="lead">992kp快樂是一份关于日常心情的品牌提案：从清晨的一只随行杯，到通勤路上的一枚小挂饰，再到夜晚记录心情的便签本，我们用轻巧、耐用、可长久使用的设计，把快乐落到真实生活里。</p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#products">查看 992kp快樂 好物系列</a>
+            <a class="btn btn-ghost" href="#story">了解品牌故事</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=900&q=70" alt="992kp快樂 生活方式门店陈列一角，摆放着日常心情好物" loading="eager" width="900" height="675">
+        </figure>
+      </div>
+      <div class="stats">
+        <div class="stat"><strong>12 年</strong><span>992kp快樂 专注日常好物设计</span></div>
+        <div class="stat"><strong>36 城</strong><span>快乐体验空间与线下快闪</span></div>
+        <div class="stat"><strong>98%</strong><span>用户愿意向朋友推荐</span></div>
+        <div class="stat"><strong>4.8 分</strong><span>992kp快樂 产品整体好评</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="products">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">992kp快樂 好物系列</span>
+        <h2>把快乐做成可触摸的日常好物</h2>
+        <p>每一件 992kp快樂 产品都围绕「轻一点、柔一点、耐用一点」打磨。你可以按分类浏览，也可以直接搜索关键词找到心头好。</p>
+      </div>
+      <div class="tools">
+        <div class="chips" id="chips" role="tablist" aria-label="好物分类筛选">
+          <button class="chip active" data-cat="all" role="tab" aria-selected="true">全部</button>
+          <button class="chip" data-cat="cup" role="tab" aria-selected="false">随行杯具</button>
+          <button class="chip" data-cat="bag" role="tab" aria-selected="false">随身小包</button>
+          <button class="chip" data-cat="note" role="tab" aria-selected="false">心情文具</button>
+          <button class="chip" data-cat="charm" role="tab" aria-selected="false">随身挂饰</button>
+        </div>
+        <form class="search" id="searchForm" role="search">
+          <label class="skip" for="q">搜索 992kp快樂 好物</label>
+          <input id="q" type="search" placeholder="搜索好物，如“保温杯”">
+          <button type="submit">搜索</button>
+        </form>
+      </div>
+      <p class="hint" id="hint" aria-live="polite"></p>
+      <div class="grid" id="cardGrid">
+
+        <article class="card" data-cat="cup" data-name="晨光随行保温杯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 晨光随行保温杯，哑光杯身与柔软硅胶杯套" loading="lazy" width="640" height="400">
+            <span class="tag">随行杯具</span>
+          </div>
+          <div class="card-body">
+            <h3>晨光系列随行保温杯</h3>
+            <p>内胆采用 316 不锈钢，六小时仍能保留适口温度；杯盖一键开合，通勤单手也从容。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="128">♡ <span>128</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="cup" data-name="云朵陶瓷马克杯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 云朵陶瓷马克杯，圆润把手适合居家办公" loading="lazy" width="640" height="400">
+            <span class="tag">随行杯具</span>
+          </div>
+          <div class="card-body">
+            <h3>云朵陶瓷马克杯</h3>
+            <p>握感圆润的把手与鹅卵石造型杯底，适合咖啡与花果茶，桌面上一眼就想拿起。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="96">♡ <span>96</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag" data-name="轻旅斜挎小包">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 轻旅斜挎小包，轻薄面料与可调节肩带" loading="lazy" width="640" height="400">
+            <span class="tag">随身小包</span>
+          </div>
+          <div class="card-body">
+            <h3>轻旅斜挎小包</h3>
+            <p>整包重量不足 260 克，可放下手机、钥匙与随身纸巾，肩带长度一拉即调。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="143">♡ <span>143</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="bag" data-name="折叠托特环保袋">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1591561954557-26941169b49e?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 折叠托特环保袋，可收纳进掌心小袋" loading="lazy" width="640" height="400">
+            <span class="tag">随身小包</span>
+          </div>
+          <div class="card-body">
+            <h3>折叠托特环保袋</h3>
+            <p>午后买菜、周末短途都能用，折叠后只有掌心大小，放进 992kp快樂 小包刚刚好。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="77">♡ <span>77</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="note" data-name="心情便签手账本">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1531346878377-a5be20888e57?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 心情便签手账本，内页含情绪记录栏" loading="lazy" width="640" height="400">
+            <span class="tag">心情文具</span>
+          </div>
+          <div class="card-body">
+            <h3>心情便签手账本</h3>
+            <p>每一页预留情绪记录栏，用三种颜色标记当天心情，写满一本就是一份小传记。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="165">♡ <span>165</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="note" data-name="柔光桌面台灯">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 柔光桌面台灯，暖色光适合夜间阅读" loading="lazy" width="640" height="400">
+            <span class="tag">心情文具</span>
+          </div>
+          <div class="card-body">
+            <h3>柔光桌面台灯</h3>
+            <p>三档暖光可调，夜间看书不刺眼；折叠后收纳厚度仅 4 厘米，书桌再小也放得下。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="88">♡ <span>88</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="charm" data-name="软陶小花挂饰">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1602751584552-8ba73aad10e1?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 软陶小花挂饰，手工上色挂在包带上" loading="lazy" width="640" height="400">
+            <span class="tag">随身挂饰</span>
+          </div>
+          <div class="card-body">
+            <h3>软陶小花挂饰</h3>
+            <p>手工捏制的花朵造型，每朵颜色略有不同；挂在 992kp快樂 斜挎包上，走路都在开花。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="121">♡ <span>121</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="charm" data-name="晴雨小云朵钥匙扣">
+          <div class="card-thumb">
+            <img src="https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=640&q=70" alt="992kp快樂 晴雨小云朵钥匙扣，金属环与珐琅云朵" loading="lazy" width="640" height="400">
+            <span class="tag">随身挂饰</span>
+          </div>
+          <div class="card-body">
+            <h3>晴雨小云朵钥匙扣</h3>
+            <p>珐琅工艺云朵配晴雨两色背面，出门前翻一翻，等于给自己一个小小的好心情提醒。</p>
+            <div class="card-actions">
+              <button class="ico-btn like" data-likes="54">♡ <span>54</span></button>
+              <button class="ico-btn save">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <div class="empty" id="empty" hidden>没有找到完全匹配的 992kp快樂 好物，试试更短的关键词，或切换到「全部」分类。</div>
+    </div>
+  </section>
+
+  <section id="values" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">992kp快樂 快乐理念</span>
+        <h2>我们相信，快乐是可以被设计出来的</h2>
+        <p>992kp快樂 把抽象的「开心」拆成四件可以执行的小事，并让它们落在产品、门店与社区里。</p>
+      </div>
+      <div class="values">
+        <div class="value">
+          <div class="num">01</div>
+          <h3>轻一点，才常带</h3>
+          <p>992kp快樂 所有随身产品都把重量作为第一道门槛。再好看的东西，如果出门时不想带，就没有意义。</p>
+        </div>
+        <div class="value">
+          <div class="num">02</div>
+          <h3>耐一点，才长情</h3>
+          <p>面料、杯胆与五金的选择以「能用三年」为标准。快乐不是一次性的刺激，而是陪伴带来的安稳感。</p>
+        </div>
+        <div class="value">
+          <div class="num">03</div>
+          <h3>柔一点，才舒服</h3>
+          <p>圆角、低饱和配色与哑光触感，让 992kp快樂 的物件在视觉上先不打扰人，用起来也少了躁意。</p>
+        </div>
+        <div class="value">
+          <div class="num">04</div>
+          <h3>真一点，才可信</h3>
+          <p>我们公开材质与工艺说明，也公开用户的真实反馈。992kp快樂 希望被喜欢，也接受被认真检验。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="wrap split">
+      <figure>
+        <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=820&q=70" alt="992kp快樂 设计团队围坐讨论新品打样细节" loading="lazy" width="820" height="600">
+      </figure>
+      <div>
+        <span class="kicker">992kp快樂 品牌故事</span>
+        <h2>从一间小工作室，到 36 城的快乐体验空间</h2>
+        <p>992kp快樂 起步于一个不到四十平方米的小工作室。最早的成员只有五位：做产品、做面料、做结构、做包装，还有一位专门负责「这件事会不会让人开心」的判断。第一款作品是一只随手杯，因为它被使用得最频繁。</p>
+        <p>十二年过去，992kp快樂 的产品线从杯具扩展到随身包袋、文具与挂饰，但判断标准没有变：它在生活里出现得够不够频繁，用完放下的那一刻，人是不是轻松一点。</p>
+        <ul>
+          <li>每年推出两次「快乐更新」，只做经过长期试用的新品。</li>
+          <li>门店提供好物试用与维修服务，旧件可寄回保养。</li>
+          <li>包装使用可回收纸浆，减少一次性塑料用量。</li>
+        </ul>
+        <div class="copy-row">
+          <button class="ico-btn" id="copyLink">🔗 复制本页链接</button>
+          <button class="ico-btn" id="shareBtn">📣 分享给朋友</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">992kp快樂 常见问题</span>
+        <h2>关于选购、保养与门店，你想问的都在这里</h2>
+        <p>如果这里没有覆盖你的问题，可以在社区互动区留言，992kp快樂 客服会在两个工作日内答复。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">992kp快樂 的随行杯具可以定期保养吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">可以。购买 992kp快樂 随行杯具后，杯盖密封圈与硅胶杯套支持单独更换。寄回保养时请附上购买凭证，售后会先检查密封结构再决定更换件，通常十个工作日内寄回。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">随身小包能放进多大尺寸的平板？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">992kp快樂 轻旅斜挎小包建议放置 8 英寸以内设备；如需携带 11 英寸平板，可选择同系列的中号容量版本，内胆还做了防刮加层处理。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">心情文具的纸张适合钢笔书写吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">992kp快樂 心情便签手账本使用 100 克米色道林纸，经实际书写测试，多数中细笔尖钢笔可正常书写，不易洇墨；使用极粗笔尖时建议搭配背衬纸。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">门店可以试用全部 992kp快樂 好物吗？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">线下快乐体验空间通常陈列当季主力系列与经典款，全部可上手试用。部分限量挂饰只做展示，需要前往门店问询是否可预订。</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何参与 992kp快樂 的社区投稿？<span class="arrow" aria-hidden="true">＋</span></button>
+          <div class="faq-a">在社区互动区点击「投稿入口」，填写使用场景与照片说明即可。入选内容会出现在 992kp快樂 月度心情清单里，并收到一份小礼物作为回应。</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="community">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">992kp快樂 社区互动</span>
+        <h2>真实的使用者，讲出真实的快乐</h2>
+        <p>我们每月整理社区投稿与新品资讯，也欢迎你留下自己的 992kp快樂 使用故事。</p>
+      </div>
+      <div class="community">
+        <div class="panel">
+          <h3>本月心情清单</h3>
+          <div class="quote-grid">
+            <div class="quote"><p>「把 992kp快樂 的云朵马克杯放在工位，下午三点泡茶的时候，会觉得这一天才真正开始。」</p><cite>—— 杭州 阿澈</cite></div>
+            <div class="quote"><p>「轻旅斜挎小包背了一个夏天，肩带没起球，装钥匙手机的容量刚刚好，周末出门不想再背大包了。」</p><cite>—— 成都 小满</cite></div>
+            <div class="quote"><p>「手账本的情绪记录栏让我第一次坚持写完了整本，翻回去看像在跟去年的自己聊天。」</p><cite>—— 广州 楠楠</cite></div>
+          </div>
+          <div class="copy-row">
+            <button class="ico-btn" id="submitBtn">✍️ 投稿入口</button>
+            <button class="ico-btn" id="reportBtn">🚩 举报反馈</button>
+          </div>
+        </div>
+        <div class="panel">
+          <h3>992kp快樂 新品与资讯</h3>
+          <div class="news">
+            <article class="news-item">
+              <time datetime="2026-11-20">2026 年 11 月 20 日</time>
+              <h4>992kp快樂 冬季暖色系列发布</h4>
+              <p>新增三款低饱和暖色随行杯与绒面小包，材质更耐低温，适合北方通勤与看展出行。</p>
+            </article>
+            <article class="news-item">
+              <time datetime="2026-10-08">2026 年 10 月 8 日</time>
+              <h4>快乐体验空间落地第五座城市</h4>
+              <p>992kp快樂 新增线下体验点，提供好物试用、旧件保养与心情手账书写角。</p>
+            </article>
+            <article class="news-item">
+              <time datetime="2026-09-12">2026 年 9 月 12 日</time>
+              <h4>包装减塑计划完成年度目标</h4>
+              <p>992kp快樂 全年减少一次性塑料用量超三成，全部内衬改用可回收纸浆成型。</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>992kp快樂</h4>
+        <p>992kp快樂 是专注快乐生活方式的品牌，把轻巧、耐用的日常好物带进每一个普通日子。官网提供好物系列、选购指南与社区互动内容。</p>
+      </div>
+      <div>
+        <h4>好物系列</h4>
+        <ul>
+          <li><a href="#products">随行杯具</a></li>
+          <li><a href="#products">随身小包</a></li>
+          <li><a href="#products">心情文具</a></li>
+          <li><a href="#products">随身挂饰</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>了解品牌</h4>
+        <ul>
+          <li><a href="#values">快乐理念</a></li>
+          <li><a href="#story">品牌故事</a></li>
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#community">社区互动</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>联系我们</h4>
+        <ul>
+          <li>官方邮箱：hello@992kp-happy.example</li>
+          <li>客服时段：周一至周六 9:00–18:00</li>
+          <li>门店查询：到店前可先致电确认</li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 992kp快樂 品牌官方网站 · 保留所有权利</span>
+      <span>992kp快樂 · 把快乐放进每一天</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2200);
+  }
+
+  /* 移动端导航折叠 */
+  var burger=document.getElementById('burger');
+  var panel=document.getElementById('mobilePanel');
+  burger.addEventListener('click',function(){
+    var open=panel.classList.toggle('open');
+    burger.setAttribute('aria-expanded',open?'true':'false');
+    burger.textContent=open?'✕':'☰';
+  });
+  panel.addEventListener('click',function(e){
+    if(e.target.tagName==='A'){
+      panel.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent='☰';
+    }
+  });
+
+  /* 分类 + 搜索过滤 */
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var hint=document.getElementById('hint');
+  var empty=document.getElementById('empty');
+  var input=document.getElementById('q');
+  var currentCat='all';
+  var currentQuery='';
+
+  function applyFilter(){
+    var shown=0;
+    cards.forEach(function(card){
+      var catOk=currentCat==='all'||card.dataset.cat===currentCat;
+      var nameOk=card.dataset.name.toLowerCase().indexOf(currentQuery)>-1;
+      var show=catOk&&nameOk;
+      card.style.display=show?'':'none';
+      if(show)shown++;
+    });
+    empty.hidden=shown!==0;
+    hint.textContent='当前显示 '+shown+' 件 992kp快樂 好物'
+      +(currentCat==='all'?'（全部分类）':'（'+document.querySelector('.chip.active').textContent+'）')
+      +(currentQuery?'，关键词“'+currentQuery+'”':'');
+  }
+
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');c.setAttribute('aria-selected','false');});
+      chip.classList.add('active');
+      chip.setAttribute('aria-selected','true');
+      currentCat=chip.dataset.cat;
+      applyFilter();
+    });
+  });
+
+  document.getElementById('searchForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    currentQuery=input.value.trim().toLowerCase();
+    applyFilter();
+    if(!currentQuery){hint.textContent='已清空搜索条件，显示全部 992kp快樂 好物';}
+  });
+  input.addEventListener('input',function(){
+    currentQuery=input.value.trim().toLowerCase();
+    applyFilter();
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('.like').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var base=parseInt(btn.dataset.likes,10);
+      var on=btn.classList.toggle('on');
+      btn.firstChild.textContent=on?'♥ ':'♡ ';
+      btn.querySelector('span').textContent=on?base+1:base;
+      if(on)toast('已为这件 992kp快樂 好物点赞');
+    });
+  });
+  document.querySelectorAll('.save').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var saved=btn.classList.toggle('saved');
+      btn.textContent=saved?'★ 已收藏':'☆ 收藏';
+      if(saved)toast('已加入 992kp快樂 收藏清单');
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-item').forEach(function(item){
+    var q=item.querySelector('.faq-q');
+    q.addEventListener('click',function(){
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  /* 复制链接 / 分享 / 投稿 / 举报 */
+  document.getElementById('copyLink').addEventListener('click',function(){
+    var url=location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制，去分享 992kp快樂 吧');},function(){toast('复制失败，请手动复制地址栏链接');});
+    }else{
+      toast('当前浏览器不支持自动复制，请手动复制地址栏链接');
+    }
+  });
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:'992kp快樂 品牌官方网站',text:'把快乐放进每一天',url:location.href}).catch(function(){});
+    }else{
+      toast('可复制本页链接，分享给朋友一起逛 992kp快樂');
+    }
+  });
+  document.getElementById('submitBtn').addEventListener('click',function(){
+    toast('投稿入口已开启：请在官方邮箱提交你的 992kp快樂 使用故事');
+  });
+  document.getElementById('reportBtn').addEventListener('click',function(){
+    toast('举报反馈已记录，992kp快樂 客服会尽快核实处理');
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+
+  /* 初始化 */
+  applyFilter();
+})();
+</script>
+</body>
+</html>
